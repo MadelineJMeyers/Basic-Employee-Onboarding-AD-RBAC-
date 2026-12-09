@@ -1,0 +1,4 @@
+Domain Name: NMG.com
+Domain Controller Name: NMG-DC01
+IP Address: 192.168.100.27
+Date Completed: 12/06/2026

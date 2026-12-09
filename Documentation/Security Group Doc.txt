@@ -1,0 +1,5 @@
+Domain Name: NMG.com
+OUs Created: Finance, HR, IT, Operations
+Security Groups Created: Finance-Users, HR-Users, IT-Users, Operations-Users
+Purpose of each OU: An OU is a folder for users within each department. These are used to organize users within the departments and to manage user policies for each department separate from security protocols for the users within the OU.
+Date: 12/06/2026
