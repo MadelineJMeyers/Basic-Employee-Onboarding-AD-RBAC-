@@ -7,7 +7,7 @@ Prior to my involvement the Active Directory was disorganized due to a lack of u
 I built NMG.com using Windows Server 2022 and its Active Directory management software. I created the OUs that were needed for each department of the organization to keep the users organized properly which aided with diagnosing an issue later in the project. I created the security groups for the users to help managed their levels of access to ensure cohesion between coworkers in the same department. Using these security groups I made sure that the users were given the least amount of privilege needed to perform their roles correctly and to avoid any users gaining access to information that they should not be able to access.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+[Demonstration of the project](https://www.loom.com/share/46226f1871df4a1fba1511731eff3f87)
 
 ## Tools Used
 * Windows Server
